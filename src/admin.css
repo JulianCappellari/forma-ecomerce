@@ -1,0 +1,1005 @@
+.orders li {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.orders header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+.orders header strong:last-child {
+  margin-left: auto;
+}
+.orders time,
+.orders p {
+  color: var(--muted);
+}
+.orders p {
+  margin: 6px 0 12px;
+}
+.orders li > div {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.orders li > div button {
+  border: 1px solid #928f87;
+  border-radius: 40px;
+  min-height: 40px;
+  padding: 0 18px;
+  font-size: 14px;
+}
+.badge {
+  background: var(--sand);
+  border-radius: 40px;
+  padding: 3px 12px;
+  font-size: 13px;
+}
+.badge.off {
+  background: #f3dcd5;
+}
+.editor {
+  display: grid;
+  gap: 16px;
+  max-width: 560px;
+}
+.editor label,
+.login label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.editor :is(input:not([type='checkbox'], [type='file']), textarea, select),
+.login input {
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 10px 14px;
+  border: 1px solid #928f87;
+  border-radius: 6px;
+  background: transparent;
+}
+.editor input[type='color'] {
+  height: 48px;
+  padding: 4px;
+}
+.editor .check {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.editor .check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--ink);
+}
+.pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.upload {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 6px 16px;
+  align-items: center;
+}
+.upload img,
+.placeholder {
+  width: 96px;
+  height: 96px;
+  border-radius: 8px;
+  background: var(--sand);
+  object-fit: contain;
+}
+.upload p {
+  grid-column: 1 / -1;
+  font-size: 14px;
+}
+.upload input {
+  font-size: 13px;
+  max-width: 100%;
+}
+.login {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.login form {
+  display: grid;
+  gap: 18px;
+  width: min(380px, 100%);
+}
+.login h1 {
+  font-size: 46px;
+}
+.hint {
+  color: var(--muted);
+  font-size: 13px;
+}
+.editor.wideEditor {
+  max-width: 760px;
+}
+.editor fieldset {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid #8a847c;
+  border-radius: 8px;
+  min-width: 0;
+}
+.editor .row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+}
+.editor .row > label {
+  flex: 1 1 120px;
+}
+.editor .row input,
+.editor .row select {
+  min-width: 0;
+  width: 100%;
+}
+.editor .row .check input {
+  width: auto;
+}
+.login details {
+  width: min(100%, 360px);
+}
+.admin,
+.login {
+  --paper: #f8f7f4;
+  --sand: #edeae4;
+  --muted: #68645e;
+  --line: #e6e2dc;
+  --ink: #281f1f;
+  --accent: #561e2b;
+  background: var(--paper);
+  color: var(--ink);
+  min-height: 100dvh;
+  font-size: 15px;
+}
+.admin {
+  display: grid;
+  grid-template-columns: 235px minmax(0, 1fr);
+}
+.admin aside {
+  background: #30171e;
+  color: #fffbf6;
+  padding: 26px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  overflow: auto;
+}
+.shopOwner,
+.admin aside button,
+.admin aside a,
+.headingRow,
+.adminActions,
+.viewStore,
+.refresh,
+.period,
+.cap,
+.textBtn,
+.miniRow,
+.stockTotal,
+.keyList li,
+.numbers dt,
+.bar,
+.filterRow,
+.open,
+.quickChange,
+.quickItem,
+.signIn .access,
+.backStore,
+.samplePage > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.shopOwner {
+  padding: 0 6px 24px;
+  border-bottom: 1px solid #ffffff24;
+  margin-bottom: 14px;
+  gap: 13px;
+}
+.shopOwner img {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: #fffbf6;
+  object-fit: contain;
+  padding: 6px;
+}
+.shopOwner strong {
+  display: block;
+  font-size: 21px;
+  line-height: 1.1;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.admin .shopOwner small {
+  color: #dbc7c7;
+  font-size: 13px;
+}
+.admin aside nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: auto;
+  padding-bottom: 24px;
+}
+.admin aside nav button {
+  transition: none;
+}
+.numbers dd small {
+  display: block;
+  font-weight: 400;
+  letter-spacing: 0;
+  margin-top: 8px;
+  line-height: 1.45;
+}
+.admin aside button,
+.admin aside a {
+  padding: 11px 15px;
+  border-radius: 9px;
+  text-align: left;
+  gap: 14px;
+  color: #f5e7e7;
+  font-size: 15px;
+}
+.admin aside .panelMenu,
+.admin aside > a {
+  display: none;
+}
+.admin aside nav button:nth-child(8) {
+  margin-top: 18px;
+  position: relative;
+}
+.admin aside nav button:nth-child(8):before {
+  content: '';
+  display: block;
+  border-top: 1px solid #ffffff24;
+  position: absolute;
+  top: -12px;
+  left: 4px;
+  right: 4px;
+}
+.admin aside nav span {
+  margin-left: auto;
+  background: #efcdc2;
+  color: #512130;
+  border-radius: 16px;
+  padding: 0 7px;
+  font-size: 13px;
+}
+.admin aside :is(button, a):hover {
+  background: #fff1;
+}
+.admin aside nav button[aria-current] {
+  background: #f5e9e1;
+  color: #421723;
+  font-weight: 600;
+}
+.admin aside :focus-visible {
+  outline-color: white;
+}
+.admin > main {
+  min-width: 0;
+  padding: 35px clamp(24px, 3.7vw, 74px) 70px;
+  width: 100%;
+  max-width: 1630px;
+  margin: auto;
+  margin-block: 0;
+}
+.headingRow,
+.period,
+.cap {
+  justify-content: space-between;
+}
+.headingRow {
+  margin-bottom: 32px;
+  align-items: center;
+}
+.headingRow small,
+.access {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.admin h1 {
+  font-size: clamp(40px, 3.65vw, 64px);
+  font-weight: 620;
+  margin-top: 5px;
+}
+.admin h2 {
+  font-size: 28px;
+  margin: 30px 0 16px;
+}
+.admin .period h2,
+.admin .cap h2 {
+  font-size: 24px;
+  margin: 0;
+  font-weight: 590;
+  font-stretch: 95%;
+}
+.viewStore,
+.refresh,
+.admin .primary,
+.signIn .primary,
+.quickChange {
+  border-radius: 10px;
+  justify-content: center;
+  min-height: 44px;
+}
+.viewStore,
+.refresh {
+  border: 1px solid #dedad4;
+  background: white;
+  font-size: 14px;
+  font-weight: 550;
+  padding: 0 16px;
+  white-space: nowrap;
+}
+.refresh,
+.quickChange {
+  width: 42px;
+  padding: 0;
+}
+.refresh:hover,
+.quickChange:hover,
+.viewStore:hover,
+.orders button:hover {
+  background: var(--sand);
+}
+.admin .primary {
+  gap: 10px;
+  padding: 0 20px;
+}
+.admin .primary:hover,
+.login .primary:hover {
+  background: #38131c;
+}
+.admin .status:not(:empty),
+.admin .error,
+.login .error {
+  padding: 12px 15px;
+  font-weight: 550;
+  margin: 0 0 18px;
+  border-radius: 9px;
+  color: #275335;
+  background: #deeddf;
+}
+.admin .error,
+.login .error {
+  color: #882d21;
+  background: #fbe7de;
+}
+.hint,
+.admin small {
+  color: var(--muted);
+}
+.admin small,
+.hint {
+  font-size: 14px;
+}
+.period {
+  margin-bottom: 16px;
+}
+.admin select,
+.admin .field {
+  border-radius: 10px;
+  border: 1px solid #dad6ce;
+  background: white;
+  padding: 10px 13px;
+  min-height: 42px;
+  min-width: 0;
+}
+.admin .field input {
+  min-width: 0;
+}
+.numbers,
+.deskGrid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0 0 18px;
+}
+.numbers > div,
+.box,
+.scroll,
+.orders li,
+.brandSample,
+.admin main > .editor,
+.identity {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  box-shadow: 0 2px 3px #2a120705;
+}
+.numbers > div,
+.box,
+.admin main > .editor,
+.brandSample,
+.identity {
+  padding: clamp(18px, 1.7vw, 28px);
+  min-width: 0;
+}
+.numbers > div:first-child {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+.numbers > div:first-child small {
+  color: #efdeda;
+}
+.numbers dt {
+  font-size: 15px;
+  font-weight: 550;
+}
+.numbers dd {
+  margin: 16px 0 5px;
+  line-height: 1.1;
+  font-size: clamp(27px, 2.55vw, 48px);
+  letter-spacing: -0.035em;
+  font-weight: 580;
+  overflow-wrap: anywhere;
+}
+.deskGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.cap {
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+.textBtn {
+  gap: 6px;
+  font-weight: 600;
+  color: var(--accent);
+  font-size: 14px;
+}
+.textBtn:hover {
+  text-decoration: underline;
+}
+.stockTotal {
+  padding: 6px 0;
+  color: #514941;
+}
+.segments {
+  display: flex;
+  gap: 3px;
+  border-radius: 6px;
+  overflow: hidden;
+  height: 15px;
+  margin: 14px 0 25px;
+}
+.keyList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 26px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.keyList li {
+  font-size: 14px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.keyList i {
+  width: 9px;
+  height: 9px;
+  flex: none;
+  border-radius: 50%;
+}
+.keyList b,
+.miniRow b,
+.qtyAlert {
+  margin-left: auto;
+  font-weight: 550;
+}
+.miniRow {
+  width: 100%;
+  padding: 10px 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.miniRow + .miniRow {
+  border-top: 1px solid var(--line);
+}
+.miniRow img,
+.admin table img {
+  width: 45px;
+  height: 45px;
+  border-radius: 9px;
+  background: var(--sand);
+}
+.qtyAlert,
+.pill {
+  font-size: 13px;
+  font-weight: 550;
+  padding: 4px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.qtyAlert {
+  color: #924123;
+  background: #fcf0e5;
+}
+.pill {
+  background: #e7f3ea;
+  color: #31543b;
+}
+.pill.star {
+  background: #f4e7ec;
+  color: #742e43;
+}
+.pill.hidden {
+  background: var(--sand);
+  color: #504b45;
+}
+.emptyNote {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 36px 20px;
+  text-align: center;
+  color: var(--muted);
+}
+.bar,
+.filterRow {
+  margin: 0 0 15px;
+  flex-wrap: wrap;
+}
+.bar .field {
+  flex: 1 1 210px;
+}
+.filterRow small {
+  margin-left: auto;
+}
+.scroll {
+  overflow: auto;
+}
+.admin table {
+  width: 100%;
+  font-size: 15px;
+  border-collapse: collapse;
+}
+.admin th,
+.admin td {
+  text-align: left;
+  padding: 11px 15px;
+  font-variant-numeric: tabular-nums;
+}
+.admin th {
+  background: #f0eeea;
+  color: #5b554e;
+  font-size: 14px;
+  font-weight: 530;
+}
+.admin td {
+  border-top: 1px solid var(--line);
+}
+.admin td:first-child {
+  width: 38%;
+}
+.admin tr:hover {
+  background: #fcfaf8;
+}
+.open {
+  font-weight: 570;
+  text-align: left;
+  gap: 14px;
+  overflow-wrap: anywhere;
+}
+.open:hover {
+  text-decoration: underline;
+}
+.warn {
+  color: #9a3421;
+  font-weight: 600;
+}
+.orders {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+.orders li {
+  margin: 14px 0;
+  padding: 22px;
+  overflow-wrap: anywhere;
+}
+.orders header {
+  position: static;
+  height: auto;
+  padding: 0;
+  background: none;
+}
+.admin .editor {
+  max-width: 810px;
+}
+.admin .editor fieldset,
+.admin .editor :is(textarea, input:not([type='checkbox'], [type='file']), select),
+.login input {
+  background: white;
+  border-radius: 10px;
+  border-color: #c9c4bc;
+  min-width: 0;
+}
+.admin .editor label,
+.admin .editor .upload,
+.identityGrid > * {
+  min-width: 0;
+}
+.admin .editor .upload {
+  grid-template-columns: 90px minmax(0, 1fr);
+}
+.admin .editor .upload img {
+  width: 90px;
+}
+.admin .editor .upload input {
+  width: 100%;
+}
+.admin dialog {
+  background: var(--paper);
+  width: min(100%, 560px);
+}
+.admin dialog h2 {
+  margin: 0 0 26px;
+  font-size: 34px;
+}
+.admin dialog .primary {
+  min-height: 50px;
+}
+.admin .quickItem img {
+  width: 78px;
+  height: 78px;
+  border-radius: 10px;
+}
+.quickItem strong {
+  font-size: 18px;
+}
+.quickItem p {
+  margin: 4px 0;
+}
+.identityGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.brandSample {
+  position: sticky;
+  top: 22px;
+}
+.samplePage {
+  color: white;
+  padding: 20px 20px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.samplePage > div {
+  font-size: 14px;
+}
+.samplePage > div:first-child {
+  font-size: 19px;
+  font-weight: 600;
+}
+.samplePage > div img {
+  width: 25px;
+  height: 24px;
+  object-fit: contain;
+}
+.samplePage img[src='/marca.svg'] {
+  filter: invert(1);
+}
+.samplePage svg {
+  margin-left: auto;
+}
+.samplePage strong {
+  display: block;
+  font-size: clamp(30px, 3vw, 60px);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  margin: 35px 0 14px;
+}
+.samplePage > img {
+  width: calc(100% + 40px);
+  aspect-ratio: 1.9;
+  margin: 22px -20px 0;
+}
+.brandSample .hint {
+  margin-top: 14px;
+}
+.signIn {
+  display: grid;
+  padding: 0;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+}
+.loginPhoto {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  min-height: 100vh;
+}
+.loginPhoto img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-position: 72% center;
+}
+.signInner {
+  width: min(390px, 80%);
+  padding: 95px 0;
+  min-width: 0;
+}
+.signIn form,
+.signIn details {
+  width: 100%;
+}
+.signIn .primary {
+  height: 51px;
+  width: 100%;
+}
+.signIn h1 {
+  font-size: clamp(44px, 4vw, 68px);
+  margin: 6px 0 0;
+}
+.signIn form > p {
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.signIn details {
+  margin-top: 22px;
+}
+.signIn summary {
+  font-weight: 550;
+  font-size: 14px;
+  color: var(--accent);
+}
+.signIn details form {
+  margin-top: 16px;
+}
+.passField {
+  position: relative;
+}
+.passField input {
+  padding-right: 50px;
+}
+.passField button {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 44px;
+  display: grid;
+  place-items: center;
+}
+.backStore {
+  position: absolute;
+  right: 5vw;
+  top: 34px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.signIn .access {
+  font-size: 12px;
+  color: var(--accent);
+}
+@media (max-width: 1110px) {
+  .admin {
+    grid-template-columns: 200px minmax(0, 1fr);
+  }
+  .admin > main {
+    padding-inline: 24px;
+  }
+  .admin td,
+  .admin th {
+    padding: 10px 8px;
+  }
+  .admin td:nth-child(2),
+  .admin th:nth-child(2) {
+    display: none;
+  }
+  .deskGrid {
+    grid-template-columns: 1fr;
+  }
+  .identityGrid {
+    grid-template-columns: 1fr;
+  }
+  .numbers,
+  .deskGrid {
+    gap: 12px;
+  }
+}
+@media (max-width: 860px) {
+  .admin {
+    display: block;
+  }
+  .admin aside {
+    height: auto;
+    position: static;
+    padding: 12px 18px;
+    overflow: visible;
+  }
+  .shopOwner {
+    border: none;
+    padding: 0;
+    margin: 0;
+  }
+  .shopOwner small {
+    display: block;
+  }
+  .admin aside .panelMenu {
+    display: flex;
+    margin-left: auto;
+    padding: 10px;
+  }
+  .admin aside nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding-bottom: 0;
+    margin-top: 8px;
+  }
+  .admin:not(.expanded) aside > :not(.shopOwner) {
+    display: none;
+  }
+  .admin aside nav button:nth-child(8) {
+    margin-top: 0;
+  }
+  .admin aside nav button:nth-child(8):before {
+    display: none;
+  }
+  .admin > main {
+    padding: 25px 18px 52px;
+  }
+  .headingRow {
+    margin-bottom: 22px;
+  }
+  .viewStore {
+    padding: 0 10px;
+  }
+  .adminActions {
+    gap: 6px;
+  }
+  .admin .editor .pair {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 700px) {
+  .signIn {
+    grid-template-columns: 1fr;
+    align-content: start;
+  }
+  .loginPhoto {
+    min-height: 0;
+    height: clamp(160px, 28svh, 270px);
+  }
+  .loginPhoto img {
+    object-position: 65% 58%;
+  }
+  .signInner {
+    padding: 38px 0;
+    width: min(88%, 420px);
+  }
+  .backStore {
+    background: var(--paper);
+    padding: 9px 14px;
+    border-radius: 30px;
+    top: 15px;
+  }
+  .numbers {
+    grid-template-columns: 1fr 1fr;
+  }
+  .numbers > div:first-child {
+    grid-column: 1/-1;
+  }
+  .numbers > div {
+    padding: 16px;
+  }
+  .numbers dt {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .admin h1 {
+    font-size: 35px;
+  }
+  .headingRow small {
+    font-size: 12px;
+  }
+  .admin th:nth-child(5),
+  .admin td:nth-child(5) {
+    display: none;
+  }
+  .admin table {
+    font-size: 14px;
+  }
+  .admin td:first-child {
+    width: auto;
+  }
+  .admin td,
+  .admin th {
+    padding: 9px 5px;
+  }
+  .admin table img {
+    width: 34px;
+    height: 38px;
+  }
+  .admin .open {
+    gap: 6px;
+  }
+  .quickChange {
+    width: 32px;
+  }
+  .admin .bar > * {
+    width: 100%;
+  }
+  .filterRow select {
+    max-width: 100%;
+    flex: 1 1 42%;
+    font-size: 13px;
+    padding-inline: 6px;
+  }
+  .panelMenu {
+    max-height: 44px;
+  }
+  .admin .box {
+    padding: 16px;
+  }
+  .admin .keyList {
+    column-gap: 12px;
+  }
+  .adminActions .viewStore {
+    font-size: 13px;
+  }
+  .admin .cap h2,
+  .admin .period h2 {
+    font-size: 21px;
+  }
+  .admin .miniRow {
+    font-size: 14px;
+  }
+}
+@media (max-width: 410px) {
+  .adminActions .viewStore {
+    padding: 0 8px;
+  }
+  .adminActions .viewStore svg {
+    display: none;
+  }
+  .admin h1 {
+    font-size: 31px;
+  }
+  .admin .numbers > div {
+    padding-inline: 10px;
+  }
+  .admin aside nav button {
+    padding-inline: 8px;
+  }
+  .admin .editor {
+    padding: 12px;
+  }
+}
+
+.admin table img.cutout,
+.admin .miniRow img.cutout {
+  background: transparent;
+  border-radius: 0;
+  object-fit: contain;
+}

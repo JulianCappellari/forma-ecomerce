@@ -1,0 +1,21 @@
+// Shared quadrant order, from top left to bottom right.
+export const sheets = {
+  luminarias: ['laton', 'roja', 'orbita', 'curva'],
+  tejidos: ['costa', 'cilindro', 'rosa', 'yute'],
+  viaje: ['revistas', 'aroma', 'cofre', 'onda'],
+  trabajo: ['agenda', 'lapiz', 'libros', 'cuero'],
+  aire: ['cesta', 'salvia', 'playa', 'valle'],
+  verde: ['ficus', 'helecho', 'cactus', 'lirio'],
+  uno: ['nube', 'ambar', 'torno', 'lava'],
+  dos: ['rio', 'alba', 'luna', 'isla'],
+  tres: ['sur', 'asa', 'espejo', 'musgo'],
+  textiles: ['trama', 'brasa', 'oliva', 'nido'],
+  cocina: ['tabla', 'miel', 'te', 'bosque'],
+  exterior: ['barro', 'teca', 'lluvia', 'bahia'],
+  escritorio: ['foco', 'linea', 'minuto', 'orden'],
+  decoracion: ['arco', 'lazo', 'vela', 'hora'],
+  muebles: ['junco', 'centro', 'alto', 'repisa'],
+  plantas: ['olivo', 'espada', 'monstera', 'potos'],
+  cocina2: ['taza', 'olla', 'moka', 'platos'],
+  audio: ['radio', 'vinilo', 'parlante', 'auriculares'],
+}

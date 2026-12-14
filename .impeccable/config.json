@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/studio.css"
+        ],
+        "createdAt": "2026-12-13T19:48:08.994Z",
+        "reason": "Codex: .bigName es la línea inferior de un campo editable de radio 0, comprobada en la captura, no una tarjeta redondeada."
+      }
+    ]
+  }
+}

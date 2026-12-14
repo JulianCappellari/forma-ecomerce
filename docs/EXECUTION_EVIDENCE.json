@@ -1,0 +1,233 @@
+{
+  "suite_version": "3.0.0-rc.4",
+  "mode": "implement",
+  "project_type": "fullstack",
+  "experience_mode": {
+    "store": "premium-experience",
+    "studio": "premium-experience",
+    "admin": "product"
+  },
+  "ai_policy": "unspecified",
+  "capabilities": {
+    "has_ui": true,
+    "has_api_or_storage": true,
+    "creative_showcase": false,
+    "uses_gsap_plugins": true,
+    "uses_webgl": false,
+    "has_generated_assets": true,
+    "has_narrative_motion": false,
+    "changes_components": true,
+    "changes_product": true,
+    "adversarial_required": true,
+    "needs_algorithmic": false,
+    "needs_human_experience": false,
+    "uses_ai_models": false,
+    "needs_data_engineering": true,
+    "needs_reliability": false,
+    "needs_evolution": true,
+    "needs_integration": false,
+    "needs_research": false
+  },
+  "skills_read": [
+    {
+      "name": "project-architect",
+      "references": [
+        "routing.md",
+        "workflow-and-gates.md",
+        "security-and-autonomy.md",
+        "specialty-routing.md",
+        "fidelity-contract.md",
+        "execution-evidence.md"
+      ]
+    },
+    {
+      "name": "product-engineering",
+      "references": [
+        "product-and-mvp.md",
+        "architecture-and-stack.md"
+      ]
+    },
+    {
+      "name": "premium-ux-ui",
+      "references": [
+        "design-principles.md",
+        "creative-quality-bar.md",
+        "component-selection.md"
+      ]
+    },
+    {
+      "name": "visual-production",
+      "references": [
+        "asset-pipelines.md",
+        "asset-checklist.md",
+        "availability-and-asset-policy.md"
+      ]
+    },
+    {
+      "name": "quality-security",
+      "references": [
+        "verification-gates.md",
+        "security-review.md",
+        "visual-acceptance.md",
+        "performance-gates.md",
+        "visual-quality-rubric.md",
+        "adversarial-engineering.md"
+      ]
+    },
+    {
+      "name": "project-memory-bridge",
+      "origin": "external",
+      "references": []
+    },
+    {
+      "name": "smart-context-efficiency",
+      "origin": "external",
+      "references": []
+    },
+    {
+      "name": "imagegen",
+      "origin": "external",
+      "references": []
+    },
+    {
+      "name": "playwright-best-practices",
+      "origin": "external",
+      "references": []
+    },
+    {
+      "name": "creative-motion",
+      "references": [
+        "motion-choice.md",
+        "gsap-advanced.md"
+      ]
+    },
+    {
+      "name": "data-engineering",
+      "references": [
+        "data-contracts-and-pipelines.md"
+      ]
+    },
+    {
+      "name": "software-evolution",
+      "references": [
+        "evolution-protocol.md"
+      ]
+    },
+    {
+      "name": "impeccable",
+      "origin": "external",
+      "references": [
+        "polish.md",
+        "craft-floor.md"
+      ]
+    }
+  ],
+  "artifacts": {
+    "product": "docs/PRODUCT.md",
+    "design": "docs/DESIGN.md",
+    "art_direction": "docs/DESIGN.md"
+  },
+  "decisions": {
+    "visual_production": "72 fotos individuales y 11 escenas ilustrativas. Ocho escenas nuevas con ImageGen y WebP locales por Sharp. Ver docs/IMAGES-PANEL.md. T-008 incorpora 72 recortes WebP con transparencia, sin sustituir los originales. Ver docs/RECORTES.md.",
+    "art_direction": "Forma combina arcos, luz lateral y tipografía editorial con acceso directo a cada pieza del ambiente.",
+    "stack": "React, Vite, CSS propio y Node con SQLite. Integraciones optativas de pagos y correo.",
+    "motion": "GSAP Flip en tienda, ScrollTrigger, SplitText y Lenis en /estudio. Se respeta el movimiento reducido."
+  },
+  "visual_review": {
+    "captures": [
+      "docs/visual-review/estudio-1440.jpg",
+      "docs/visual-review/estudio-390.jpg",
+      "docs/visual-review/estudio-1440-completa.jpg",
+      "docs/visual-review/estudio-390-completa.jpg",
+      "docs/visual-review/pagina-1440.jpg",
+      "docs/visual-review/pagina-390.jpg",
+      "docs/visual-review/tienda-1440.jpg",
+      "docs/visual-review/panel-productos.jpg",
+      "docs/visual-review/panel-pedidos.jpg",
+      "docs/visual-review/checkout.jpg",
+      "docs/visual-review/exito.jpg",
+      "docs/visual-review/error.jpg",
+      "docs/visual-review/nuevos.jpg",
+      "docs/visual-review/panel-alta.jpg",
+      "docs/visual-review/panel-vista-1440.jpg",
+      "docs/visual-review/panel-vista-375.jpg",
+      "docs/visual-review/panel-rapido.jpg",
+      "docs/visual-review/panel-stock-390.jpg",
+      "docs/visual-review/panel-identidad.jpg",
+      "docs/visual-review/catalogo-72.jpg",
+      "docs/visual-review/catalogo-movil.jpg",
+      "docs/visual-review/galeria-audio.jpg",
+      "docs/visual-review/estudio-probar-390.jpg",
+      "docs/visual-review/estudio-probar-1440.jpg",
+      "docs/visual-review/recorte-ficha.jpg",
+      "docs/visual-review/recortes-72.jpg",
+      "docs/visual-review/recortes-390.jpg",
+      "docs/visual-review/recortes-1440.jpg"
+    ],
+    "rounds": 3,
+    "blockers_open": 0,
+    "quality_issues_open": 0
+  },
+  "scope_exclusions": [
+    "Sin facturación electrónica, operadores logísticos ni despliegue público.",
+    "Sin IA en ejecución, cobros reales ni envíos de correo externos durante las pruebas."
+  ],
+  "limitations": [
+    "Solo Chrome local con emulación móvil. Sin dispositivos reales, otros motores ni lector de pantalla.",
+    "INP, usuarios reales y rendimiento de /estudio y panel sin medir.",
+    "Servidor solo local, sin TLS. Sin lint configurado.",
+    "No se probaron Mercado Pago y Resend reales ni la imagen de Docker."
+  ],
+  "checks": [
+    {
+      "name": "build",
+      "status": "PASS",
+      "evidence": "npm run build (tsc + vite), con avisos de directivas de Lucide."
+    },
+    {
+      "name": "security-review",
+      "status": "PASS",
+      "evidence": "Revisión de cambios en server/app.ts y server/index.ts, alta local y límites de acceso. Auditoría de dependencias previa en T-004, sin dependencias nuevas en T-005."
+    },
+    {
+      "name": "abuse-cases",
+      "status": "PASS",
+      "evidence": "npm test 23 PASS. Incluye alta inicial simultánea, separación de tiendas, origen, stock, versiones e idempotencia."
+    },
+    {
+      "name": "visual-inspection",
+      "status": "PASS",
+      "evidence": "Capturas revisadas en docs/visual-review."
+    },
+    {
+      "name": "visual-quality",
+      "status": "PASS",
+      "evidence": "Revisión en docs/visual-review/review.md."
+    },
+    {
+      "name": "accessibility",
+      "status": "PASS",
+      "evidence": "Axe A/AA sin infracciones en tienda, panel y estudio; movimiento reducido y teclado en Playwright."
+    },
+    {
+      "name": "performance",
+      "status": "PASS",
+      "evidence": "T-008. Inicio local en cinco anchos con LCP 404 a 532 ms, CLS 0 y 883887 a 1032067 bytes. Sin medición de campo."
+    },
+    {
+      "name": "e2e",
+      "status": "PASS",
+      "evidence": "npm run test:e2e 22 PASS en Chrome. Estudio, tiendas, catálogo, panel, recortes y movimiento reducido."
+    },
+    {
+      "name": "data-integrity",
+      "status": "PASS",
+      "evidence": "Respaldo local, scripts/expand-demo.ts ejecutado dos veces con 24 y 0 altas. PRAGMA integrity_check ok. 72 referencias y 72 imágenes únicas servidas."
+    },
+    {
+      "name": "regression",
+      "status": "PASS",
+      "evidence": "Build y 46 pruebas. Margen y transparencia de cada WebP, interacción con mouse y teclado, galería móvil, respaldo, rubros y carga de las 72 fotos en cinco anchos."
+    }
+  ]
+}

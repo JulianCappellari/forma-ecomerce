@@ -1,0 +1,9 @@
+node_modules
+dist
+.data
+.env*
+.ai-memory
+test-results
+docs
+tests
+*.log
